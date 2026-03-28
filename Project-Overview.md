@@ -12,7 +12,7 @@ A custom-built Linux distribution (Buildroot) that listens for bird calls using 
 Managing audio capture latency, optimizing mel-spectrogram and TFLite inference performance on an embedded ARM CPU, and ensuring precise synchronization between kernel-space hardware alerts and user-space audio processing.
 
 ### Block Diagram:
-`Add Image`
+<img src="https://github.com/cu-ecen-aeld/final-project-shrutikalyankar/blob/main/Supporting_Files/Wiki/Block_Diagram.png" alt="Flowchart" width="500"/>
 
 # Target Build System
 **Buildroot**
