@@ -49,8 +49,8 @@
 ---
 
 ## 8. Source Code Organization
-* **Build System Repository:** [TBD]
-* **Application Code Repository:** [TBD]
+* **Build System Repository:** 
+* **Application Code Repository:** https://github.com/cu-ecen-aeld/final-project-shrutikalyankar
 * **Additional Repositories:** [TBD (e.g., for application Y and Z)]
 
 ---
