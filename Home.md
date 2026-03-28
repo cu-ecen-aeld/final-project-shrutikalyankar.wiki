@@ -1,44 +1,68 @@
-Project Overview
-Dan Walkes edited this page on Feb 27, 2023 · [10 revisions](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview/_history)
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
+# Project Overview
 
-Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+**Course:** CU ECEN-AELD  
+**Status:** TBD (Template)
 
-Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+---
 
-Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+## 1. Overview
+*TBD: Add your project overview, including goals and motivation.*
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+> **Requirement:** Include at least one block diagram showing all hardware components and interactions.
 
-Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+---
 
-Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+## 2. Target Build System
+*TBD: Mention whether you plan to use **Buildroot** or **Yocto**.*
 
-New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+---
 
-Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+## 3. Hardware Platform
+* **Platform:** *TBD (e.g., Raspberry Pi 4, BeagleBone Black, etc.)*
+* **Build Support:** *TBD (Include links to relevant documentation if not using standard supported hardware).*
+* **Resources:** *TBD (Mention the number/type of boards to borrow from the department or if you are sourcing them yourself).*
 
-Source Code Organization
-TBD: Modify the content below:
+---
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+## 4. Open Source Projects Used
+*TBD: Mention any open-source project content you intend to use beyond the base Buildroot/Yocto packages.*
 
-ApplicationX code will be hosted in in a repository at [TBD]
+---
 
-We request X additional repositories for application Y and Z.
+## 5. Previously Discussed Content
+*TBD: Mention content from previous assignments, lectures, or book sections (e.g., `aesdsocket`, `aesdchar`, etc.) that will be used as a basis.*
 
-Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+---
 
-Team project members:
-TBD: list members. List high level role in the project for each member
+## 6. New Content
+### Discussed in Class (Not in Assignments)
+*TBD: List items covered in lectures but not yet implemented.*
 
-Schedule Page
-https://github.com/users/shrutikalyankar/projects/1/views/1
+### New (Not Discussed in Class)
+*TBD: List entirely new technical items/topics you are exploring for this project.*
+
+---
+
+## 7. Shared Material
+*TBD: Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.*
+
+---
+
+## 8. Source Code Organization
+* **Build System Repository:** [TBD]
+* **Application Code Repository:** [TBD]
+* **Additional Repositories:** [TBD (e.g., for application Y and Z)]
+
+---
+
+## 9. Group Overview
+*Only applicable for group projects. Delete if individual.*
+
+### Team Members & Roles:
+1.  **Member Name:** [High-level role]
+2.  **Member Name:** [High-level role]
+
+---
+
+## 10. Schedule Page
+*TBD: Include a link to your shared schedule wiki page.*
