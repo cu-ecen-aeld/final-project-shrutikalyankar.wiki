@@ -18,8 +18,8 @@
 ---
 
 ## 3. Hardware Platform
-* **Platform:** *TBD (e.g., Raspberry Pi 4, BeagleBone Black, etc.)*
-* **Build Support:** *TBD (Include links to relevant documentation if not using standard supported hardware).*
+* **Platform:** *Raspberry Pi 4 (1 unit)*
+* **Build Support:** *Raspberry Pi 4 is supported via Buildroot*
 * **Resources:** *TBD (Mention the number/type of boards to borrow from the department or if you are sourcing them yourself).*
 
 ---
@@ -59,10 +59,10 @@
 *Only applicable for group projects. Delete if individual.*
 
 ### Team Members & Roles:
-1.  **Member Name:** [High-level role]
-2.  **Member Name:** [High-level role]
+1.  **Atharv More:** [High-level role]
+2.  **Shruti Kalyankar:** [High-level role]
 
 ---
 
 ## 10. Schedule Page
-*TBD: Include a link to your shared schedule wiki page.*
+*https://github.com/users/shrutikalyankar/projects/1/views/1*
