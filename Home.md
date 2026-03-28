@@ -41,4 +41,4 @@ Team project members:
 TBD: list members. List high level role in the project for each member
 
 Schedule Page
-(https://github.com/users/shrutikalyankar/projects/1/views/1)
+https://github.com/users/shrutikalyankar/projects/1/views/1
