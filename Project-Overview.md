@@ -1,5 +1,3 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 ### Goal
 Create an embedded system that identifies specific bird calls in real-time and triggers hardware responses based on the detected species.
@@ -17,12 +15,12 @@ Managing audio capture latency, optimizing mel-spectrogram and TFLite inference 
 `Add Image`
 
 # Target Build System
-***Buildroot***
+**Buildroot**
 
 # Hardware Platform
-***Platform:*** Raspberry Pi 4 (1 GB RAM minimum)  
+**Platform:** Raspberry Pi 4 (1 GB RAM minimum)  
 
-***Buildroot Support:*** The Raspberry Pi 4 is natively supported in Buildroot via the raspberrypi4_64_defconfig configuration targeting aarch64.  
+**Buildroot Support:** The Raspberry Pi 4 is natively supported in Buildroot via the raspberrypi4_64_defconfig configuration targeting aarch64.  
 
 ### Hardware Requirements:
 - Raspberry Pi 4 (borrowed from department — 1 unit)
@@ -34,8 +32,16 @@ Managing audio capture latency, optimizing mel-spectrogram and TFLite inference 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 
+| **Project** | **Purpose** | **License** |
+|-----------| ----- |-------------------|
+| ***BirdNET-Analyzer (TFLite export)*** | Pre-trained bird species classification model | MIT |
+| ***TensorFlow Lite runtime*** | On-device ML inference for ARM | Apache 2.0 |
+| ***librosa (or KissFFT)*** | Mel-spectrogram / MFCC feature extraction | ISC / BSD |
+| ***ALSA (libasound)*** | Audio capture from USB microphone | LGPL |
+| ***Xeno-canto recordings*** | Test audio clips for accuracy evaluation | CC BY-SA |
+
 # Previously Discussed Content
-***We will be using a kernel character driver (aesdchar as a structural reference) adapted from prior course assignments. The driver (/dev/birdclassifier) will:***
+**We will be using a kernel character driver (aesdchar as a structural reference) adapted from prior course assignments. The driver (/dev/birdclassifier) will:**
 - Accept write() calls from user space containing a species result string (e.g. "robin:0.94")
 - Respond to the write by asserting a GPIO output (LED/buzzer) via gpiod_set_value()
 - Support ioctl and/or wait_event so a separate monitor process can block on read() and be woken when a new classification result arrives
@@ -43,21 +49,26 @@ TBD: Mention any open source project content you intend to use with the project,
 
 
 # New Content
-***Content discussed in class but not included in previous assignments:***
+### Content discussed in class but not included in previous assignments:
 - GPIO control from kernel space using the gpiod API (gpio_request, gpiod_set_value, gpio_free)
 - Kernel wait_queue_head_t and wait_event_interruptible for blocking user-space reads
 
+### Content not yet discussed in class:
+- ALSA (Advanced Linux Sound Architecture): Linux kernel subsystem providing the PCM audio capture API used to stream microphone input. We will use libasound (user-space ALSA API) to open a PCM capture device, configure 16 kHz / 16-bit / mono parameters, and read audio frames into a ring buffer.
+- Mel-spectrogram feature extraction: Converting raw PCM audio windows into a 2D frequency-vs-time representation using a filterbank of mel-scaled frequency bins. This is the input format expected by BirdNET and most pre-trained audio classifiers.
+- TensorFlow Lite inference on ARM: Running a quantized .tflite model on the RPi 4 CPU using the TFLite C++ runtime, with the XNNPACK delegate enabled for 2–5× acceleration on ARM NEON SIMD units.
+- Real-time audio pipeline architecture: Designing a multi-threaded capture-and-process pipeline with a lock-protected queue separating the ALSA capture thread from the inference thread, to prevent buffer underruns under inference load.
+
+
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+N/A — No portions of this project are leveraged from other coursework or from previous semesters by ourselves or others, beyond the aesdchar kernel driver used as a structural reference (as noted under Previously Discussed Content).
 
 # Source Code Organization
-TBD: Modify the content below:
+**Buildroot Repository:** `https://github.com/cu-ecen-aeld/final-project-ZatharV`  
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+**Application Repository:** `https://github.com/cu-ecen-aeld/final-project-shrutikalyankar`
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+We request 2 repositories total: one for the Buildroot fork and one for the application code above.
 
 # Group Overview
 TBD: Fill in this section for group projects, delete it for individual projects
@@ -66,14 +77,16 @@ TBD: Fill in this section for group projects, delete it for individual projects
 
 This project is being completed by a group of two members:
 
-| **Team Member**       | **Responsibility**                                                                 |
+| **Team Member**       | **High-Level Role**       |
 |------------------------|------------------------------------------------------------------------------------|
-| **Atharv More**      | - Task1 - Task2 - Task3 |
-| **Shruti kalyankar**   | - Task1 - Task2 - Task3 |
+| **Atharv More**      | Kernel driver development, Buildroot image configuration, GPIO hardware integration, system bring-up |
+| **Shruti kalyankar**   | Audio capture pipeline, mel-spectrogram feature extraction, TFLite inference integration, accuracy testing |
+
+Both members share responsibility for end-to-end integration, latency tuning, and demo preparation.
 
 **Contact**:  
 Atharv More – *atharv.more@colorado.edu*  
 Shruti kalyankar – *Shruti.Kalyankar@colorado.edu*
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+`https://github.com/users/shrutikalyankar/projects/1/views/1`
