@@ -34,11 +34,11 @@ TBD: Mention any open source project content you intend to use with the project,
 
 | **Project** | **Purpose** | **License** |
 |-----------| ----- |-------------------|
-| ***BirdNET-Analyzer (TFLite export)*** | Pre-trained bird species classification model | MIT |
-| ***TensorFlow Lite runtime*** | On-device ML inference for ARM | Apache 2.0 |
-| ***librosa (or KissFFT)*** | Mel-spectrogram / MFCC feature extraction | ISC / BSD |
-| ***ALSA (libasound)*** | Audio capture from USB microphone | LGPL |
-| ***Xeno-canto recordings*** | Test audio clips for accuracy evaluation | CC BY-SA |
+| **[BirdNET-Analyzer (TFLite export)](https://github.com/birdnet-team/BirdNET-Lite.git)** | Pre-trained bird species classification model | MIT |
+| **[TensorFlow Lite runtime](https://pypi.org/project/tflite-runtime/)** | On-device ML inference for ARM | Apache 2.0 |
+| **[librosa (or KissFFT)](https://librosa.org/doc/main/index.html)** | Mel-spectrogram / MFCC feature extraction | ISC / BSD |
+| **[ALSA (libasound)](https://github.com/alsa-project/alsa-lib)** | Audio capture from USB microphone | LGPL |
+| **[Xeno-canto recordings](https://xeno-canto.org/)** | Test audio clips for accuracy evaluation | CC BY-SA |
 
 # Previously Discussed Content
 **We will be using a kernel character driver (aesdchar as a structural reference) adapted from prior course assignments. The driver (/dev/birdclassifier) will:**
@@ -64,9 +64,9 @@ TBD: Mention any open source project content you intend to use with the project,
 N/A — No portions of this project are leveraged from other coursework or from previous semesters by ourselves or others, beyond the aesdchar kernel driver used as a structural reference (as noted under Previously Discussed Content).
 
 # Source Code Organization
-**Buildroot Repository:** `https://github.com/cu-ecen-aeld/final-project-ZatharV`  
+**Buildroot Repository:** https://github.com/cu-ecen-aeld/final-project-ZatharV  
 
-**Application Repository:** `https://github.com/cu-ecen-aeld/final-project-shrutikalyankar`
+**Application Repository:** https://github.com/cu-ecen-aeld/final-project-shrutikalyankar
 
 We request 2 repositories total: one for the Buildroot fork and one for the application code above.
 
