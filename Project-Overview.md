@@ -39,6 +39,7 @@ TBD: Mention any open source project content you intend to use with the project,
 | **[librosa (or KissFFT)](https://librosa.org/doc/main/index.html)** | Mel-spectrogram / MFCC feature extraction | ISC / BSD |
 | **[ALSA (libasound)](https://github.com/alsa-project/alsa-lib)** | Audio capture from USB microphone | LGPL |
 | **[Xeno-canto recordings](https://xeno-canto.org/)** | Test audio clips for accuracy evaluation | CC BY-SA |
+| **[Buildroot](https://buildroot.org/)** | Automated tool for generating a custom Linux image | GPL-v2 |
 
 # Previously Discussed Content
 **We will be using a kernel character driver (aesdchar as a structural reference) adapted from prior course assignments. The driver (/dev/birdclassifier) will:**
